@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Downloaded tree images (large binary files)
+tree_images/
+
+# Cached API & analysis data
+data/
+
+# Generated output
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
